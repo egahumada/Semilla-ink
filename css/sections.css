@@ -672,9 +672,13 @@
   align-items: start;
 }
 
+.contact-grid > * {
+  min-width: 0;
+}
+
 .contact-grid .section__title {
-  font-size: clamp(1.85rem, 3.1vw, 2.85rem);
-  overflow-wrap: break-word;
+  font-size: clamp(1.55rem, 3vw, 2.75rem);
+  overflow-wrap: normal;
 }
 
 @media (min-width: 960px) {
@@ -688,16 +692,20 @@
   margin-top: 2rem;
   display: grid;
   gap: 1rem;
+  min-width: 0;
 }
 
 .channel-card {
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   text-align: left;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  padding: 1.15rem 1.25rem;
+  gap: 0.75rem 1rem;
+  padding: 1rem 1.15rem;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-light-strong);
   background-color: var(--color-surface-light);
@@ -717,7 +725,13 @@
 .channel-card__left {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.85rem;
+  min-width: 0;
+  flex: 1 1 190px;
+}
+
+.channel-card__left > span:last-child {
+  min-width: 0;
 }
 
 .channel-card__icon {
@@ -745,6 +759,8 @@
   margin-top: 0.2rem;
   font-weight: 700;
   font-size: var(--text-base);
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .channel-feedback {
@@ -769,10 +785,14 @@
 
 /* Formulario oscuro de alto impacto */
 .quote-form-card {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  min-width: 0;
   background-color: var(--color-ink);
   color: var(--color-white);
   border-radius: var(--radius-lg);
-  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  padding: clamp(1.25rem, 3.5vw, 2.5rem);
   border: 1px solid var(--border-dark);
 }
 
@@ -794,6 +814,7 @@
 .quote-form {
   display: grid;
   gap: 1.15rem;
+  min-width: 0;
 }
 
 .hp-field {
@@ -808,6 +829,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 1.15rem;
+  min-width: 0;
 }
 
 @media (min-width: 640px) {
@@ -819,6 +841,7 @@
 .field {
   display: grid;
   gap: 0.45rem;
+  min-width: 0;
 }
 
 .field__label {
@@ -831,6 +854,8 @@
 .field__select,
 .field__textarea {
   width: 100%;
+  min-width: 0;
+  max-width: 100%;
   padding: 0.85rem 1rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-dark-strong);

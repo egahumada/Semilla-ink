@@ -48,6 +48,10 @@
 
 .btn--block {
   width: 100%;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.25;
 }
 
 .btn__icon {
