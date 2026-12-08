@@ -118,6 +118,14 @@
       <a class="btn btn--primary btn--block" href="#contacto" data-drawer-close data-prefill-type="Página web para negocio">
         Solicitar cotización
       </a>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+        <a class="btn btn--ghost-dark btn--sm" data-whatsapp-link href="https://wa.me/56932295088?text=Hola%20Semilla.ink%2C%20me%20gustar%C3%ADa%20cotizar%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer">
+          WhatsApp
+        </a>
+        <a class="btn btn--ghost-dark btn--sm" data-email-link href="mailto:egahumada@gmail.com?subject=Cotizaci%C3%B3n%20sitio%20web%20%E2%80%94%20Semilla.ink">
+          egahumada@gmail.com
+        </a>
+      </div>
       <p class="mono-label" style="color: var(--color-gray);">SEMILLA.INK — Las ideas comienzan aquí.</p>
     </div>
   </div>
@@ -727,9 +735,9 @@
               Cuéntanos sobre tu negocio y el tipo de página que necesitas. Te responderemos con una propuesta clara y sin compromisos ocultos.
             </p>
 
-            <!-- Canales directos configurables -->
+            <!-- Canales directos -->
             <div class="contact-channels">
-              <button class="channel-card" type="button" id="whatsapp-channel-btn" data-channel="whatsapp">
+              <a class="channel-card" id="whatsapp-channel-btn" data-whatsapp-link href="https://wa.me/56932295088?text=Hola%20Semilla.ink%2C%20me%20gustar%C3%ADa%20cotizar%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer">
                 <span class="channel-card__left">
                   <span class="channel-card__icon" aria-hidden="true">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
@@ -739,13 +747,13 @@
                   </span>
                   <span>
                     <span class="channel-card__label">WhatsApp directo</span>
-                    <span class="channel-card__value" id="whatsapp-display">[Número de WhatsApp por configurar]</span>
+                    <span class="channel-card__value" id="whatsapp-display">+56 9 3229 5088</span>
                   </span>
                 </span>
-                <span class="badge badge--pending" id="whatsapp-status-badge">Por configurar</span>
-              </button>
+                <span class="badge badge--accent" id="whatsapp-status-badge">Escribir</span>
+              </a>
 
-              <button class="channel-card" type="button" id="email-channel-btn" data-channel="email">
+              <a class="channel-card" id="email-channel-btn" data-email-link href="mailto:egahumada@gmail.com?subject=Cotizaci%C3%B3n%20sitio%20web%20%E2%80%94%20Semilla.ink">
                 <span class="channel-card__left">
                   <span class="channel-card__icon" aria-hidden="true">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
@@ -755,18 +763,18 @@
                   </span>
                   <span>
                     <span class="channel-card__label">Correo electrónico</span>
-                    <span class="channel-card__value" id="email-display">[Correo electrónico por configurar]</span>
+                    <span class="channel-card__value" id="email-display">egahumada@gmail.com</span>
                   </span>
                 </span>
-                <span class="badge badge--pending" id="email-status-badge">Por configurar</span>
-              </button>
+                <span class="badge badge--accent" id="email-status-badge">Enviar</span>
+              </a>
             </div>
 
             <div class="channel-feedback" id="channel-feedback" hidden role="status" aria-live="polite"></div>
 
             <div class="contact-meta">
-              <p><strong>Cobertura:</strong> Atención remota para negocios y emprendimientos en todo Chile.</p>
-              <p><strong>Configuración:</strong> Los canales directos se habilitan desde <code>js/config.js</code> cuando definas tus datos oficiales.</p>
+              <p><strong>Cobertura:</strong> Atención remota para negocios, profesionales y pymes en todo Chile.</p>
+              <p><strong>Respuesta directa:</strong> Recibimos tu solicitud al instante y coordinamos una reunión breve para tu propuesta.</p>
             </div>
           </div>
 
@@ -774,10 +782,16 @@
           <div class="quote-form-card" data-reveal>
             <div class="quote-form-card__head">
               <h3 class="quote-form-card__title">Formulario de cotización</h3>
-              <span class="badge badge--dark" id="form-endpoint-badge">Envío por configurar</span>
+              <span class="badge badge--accent" id="form-endpoint-badge">Envío directo</span>
             </div>
 
             <form class="quote-form" id="quote-form" novalidate>
+              <!-- Campo trampa anti-spam (oculto para usuarios reales) -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="website">Sitio web</label>
+                <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+
               <div class="form-row form-row--two">
                 <div class="field">
                   <label class="field__label" for="nombre">Nombre *</label>
@@ -800,7 +814,15 @@
                 </div>
 
                 <div class="field">
-                  <label class="field__label" for="tipo-pagina">Tipo de página que necesita *</label>
+                  <label class="field__label" for="telefono">Teléfono / WhatsApp *</label>
+                  <input class="field__input" id="telefono" name="telefono" type="tel" autocomplete="tel" placeholder="+56 9 1234 5678" required>
+                  <span class="field__error" id="error-telefono" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-row form-row--two">
+                <div class="field">
+                  <label class="field__label" for="tipo-pagina">Servicio solicitado *</label>
                   <select class="field__select" id="tipo-pagina" name="tipoPagina" required>
                     <option value="">Selecciona una opción</option>
                     <option value="Página web para negocio">Página web para negocio</option>
@@ -813,6 +835,19 @@
                   </select>
                   <span class="field__error" id="error-tipo-pagina" aria-live="polite"></span>
                 </div>
+
+                <div class="field">
+                  <label class="field__label" for="presupuesto">Presupuesto estimado *</label>
+                  <select class="field__select" id="presupuesto" name="presupuesto" required>
+                    <option value="">Selecciona un rango referencial</option>
+                    <option value="Por definir / Necesito orientación">Por definir / Necesito orientación</option>
+                    <option value="Menos de $250.000 CLP">Menos de $250.000 CLP</option>
+                    <option value="$250.000 – $500.000 CLP">$250.000 – $500.000 CLP</option>
+                    <option value="$500.000 – $900.000 CLP">$500.000 – $900.000 CLP</option>
+                    <option value="Más de $900.000 CLP">Más de $900.000 CLP</option>
+                  </select>
+                  <span class="field__error" id="error-presupuesto" aria-live="polite"></span>
+                </div>
               </div>
 
               <div class="field">
@@ -822,7 +857,7 @@
               </div>
 
               <button class="btn btn--primary btn--block" type="submit" id="quote-submit">
-                Preparar solicitud de cotización
+                Enviar solicitud de cotización
                 <svg class="btn__icon btn__icon--arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                   <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
@@ -866,7 +901,8 @@
           <ul class="footer-links">
             <li><button type="button" data-open-project="master-chill">Proyecto propio: Master Chill</button></li>
             <li><a href="#contacto" data-prefill-type="Página web para negocio">Solicitar cotización</a></li>
-            <li><span style="color: var(--color-gray); font-size: var(--text-sm);" id="footer-contact-status">Contacto directo en configuración</span></li>
+            <li><a data-whatsapp-link href="https://wa.me/56932295088?text=Hola%20Semilla.ink%2C%20me%20gustar%C3%ADa%20cotizar%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer">WhatsApp: +56 9 3229 5088</a></li>
+            <li><a data-email-link href="mailto:egahumada@gmail.com?subject=Cotizaci%C3%B3n%20sitio%20web%20%E2%80%94%20Semilla.ink" id="footer-contact-status">egahumada@gmail.com</a></li>
           </ul>
         </div>
       </div>

@@ -1,26 +1,22 @@
 /**
- * Configuración centralizada de SEMILLA.INK
+ * Configuración pública de contacto y cotizaciones — SEMILLA.INK
  * ---------------------------------------------------------------------------
- * Completa estos campos con los datos reales antes de publicar en producción.
- * Mientras permanezcan vacíos (''), el sitio mostrará placeholders explícitos
- * y evitará publicar enlaces de contacto o envíos ficticios.
+ * Solo contiene datos públicos de contacto y ruta de API relativa.
+ * Todas las credenciales privadas (Resend, WhatsApp Cloud API) viven como
+ * secretos y variables de entorno en Cloudflare Workers.
  */
 window.SEMILLA_CONFIG = {
-  // Número de WhatsApp en formato internacional sin '+', espacios ni guiones.
-  // Ejemplo para Chile: '56912345678'
-  whatsappNumber: '',
-  whatsappDisplay: '[Número de WhatsApp por configurar]',
+  whatsappNumber: '56932295088',
+  whatsappDisplay: '+56 9 3229 5088',
+  whatsappUrl: 'https://wa.me/56932295088',
   whatsappPrefillMessage: 'Hola Semilla.ink, me gustaría cotizar una página web para mi negocio.',
 
-  // Correo oficial del estudio.
-  // Ejemplo: 'hola@semilla.ink'
-  emailAddress: '',
-  emailDisplay: '[Correo electrónico por configurar]',
+  emailAddress: 'egahumada@gmail.com',
+  emailDisplay: 'egahumada@gmail.com',
 
-  // Endpoint real para recibir el formulario de cotización (POST JSON).
-  // Compatible con Cloudflare Pages Functions (/api/cotizar), Cloudflare Workers o Formspree.
-  formEndpoint: '',
+  // Endpoint atendido por Cloudflare Worker (src/worker.js)
+  formEndpoint: '/api/cotizar',
 
-  // URL pública de Master Chill cuando esté publicado (opcional).
+  // URL pública de Master Chill cuando esté publicado (opcional)
   masterChillUrl: ''
 };

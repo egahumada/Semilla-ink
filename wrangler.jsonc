@@ -1,0 +1,19 @@
+{
+  "name": "semilla-ink",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-12-01",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    "NOTIFY_EMAIL_TO": "egahumada@gmail.com",
+    "WHATSAPP_TO": "56932295088",
+    "WHATSAPP_TEMPLATE_LANG": "es"
+  }
+}

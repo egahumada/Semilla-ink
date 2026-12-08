@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Reemplazar con el dominio definitivo antes de publicar en producción
-Sitemap: https://semilla.ink/sitemap.xml
+Sitemap: https://semilla-ink.egahumada.workers.dev/sitemap.xml
