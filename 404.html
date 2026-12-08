@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 · Página no encontrada — SEMILLA.INK</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#171717">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32x32.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+  <main class="page-404">
+    <section class="page-404__card" aria-labelledby="error-404-title">
+      <a href="index.html" aria-label="SEMILLA.INK - Ir al inicio">
+        <img src="assets/brand/logo-full-dark.svg" alt="SEMILLA.INK" width="184" height="32">
+      </a>
+
+      <div class="page-404__code" aria-hidden="true">404</div>
+
+      <div>
+        <div class="section__eyebrow">
+          <span class="seed-glyph" aria-hidden="true"></span>
+          <span>Ruta no encontrada</span>
+        </div>
+        <h1 id="error-404-title" style="font-family: var(--font-display); font-size: var(--text-3xl); line-height: 1.08;">
+          Esta página no existe o cambió de lugar.
+        </h1>
+      </div>
+
+      <p style="color: var(--color-gray);">
+        Puedes volver al inicio de Semilla.ink para revisar nuestros servicios, demostraciones de portafolio o solicitar una cotización para tu negocio.
+      </p>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 0.5rem;">
+        <a class="btn btn--primary" href="index.html">
+          Volver al inicio
+          <svg class="btn__icon btn__icon--arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a class="btn btn--ghost-dark" href="index.html#contacto">Solicitar cotización</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

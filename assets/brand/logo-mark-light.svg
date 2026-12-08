@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="markLightTitle">
+  <title id="markLightTitle">Símbolo geométrico SEMILLA.INK (fondo claro)</title>
+  <g transform="translate(32 32) rotate(28) translate(-32 -32)">
+    <!-- Faceta superior izquierda: estructura externa -->
+    <path d="M32 6C19 16 14 29 17 42L28 31C26 24 27 16 32 6Z" fill="#171717"/>
+    <!-- Faceta superior derecha: arco complementario -->
+    <path d="M32 6C45 16 50 29 47 42L36 31C38 24 37 16 32 6Z" fill="#171717"/>
+    <!-- Núcleo geométrico inferior: energía de inicio -->
+    <path d="M32 23L42 36C40 46 36 53 32 58C28 53 24 46 22 36L32 23Z" fill="#FF4B19"/>
+    <!-- Punto de precisión interno -->
+    <circle cx="32" cy="38" r="3.5" fill="#FFFFFF"/>
+  </g>
+</svg>

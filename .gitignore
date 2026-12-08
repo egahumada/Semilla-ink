@@ -1,0 +1,18 @@
+# Archivos de sistema y entorno local
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Variables de entorno o secretos locales
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+*.keystore
+*.jks
+
+# Herramientas locales de Cloudflare / dependencias si se usan a futuro
+.wrangler/
+node_modules/

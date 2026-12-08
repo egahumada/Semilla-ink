@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Reemplazar con el dominio definitivo antes de publicar en producción
+Sitemap: https://semilla.ink/sitemap.xml
